@@ -19,7 +19,7 @@
             "open_issues": 11,
             "owner": "k88hudson",
             "repo": "git-flight-rules",
-            "stars": 42571,
+            "stars": 42570,
             "topics": []
           },
           "first_seen": "2026-08-28T06:50:14.611Z"
@@ -40,7 +40,7 @@
             "open_issues": 5,
             "owner": "git-tips",
             "repo": "tips",
-            "stars": 21725,
+            "stars": 21724,
             "topics": [
               "git",
               "tips",
@@ -65,7 +65,7 @@
             "open_issues": 0,
             "owner": "arslanbilal",
             "repo": "git-cheat-sheet",
-            "stars": 7496,
+            "stars": 7498,
             "topics": [
               "cheatsheet",
               "git",
@@ -168,11 +168,11 @@
             "id": 134017286,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-23T09:12:27Z",
-            "open_issues": 1084,
+            "last_commit": "2026-11-28T17:29:50Z",
+            "open_issues": 1086,
             "owner": "jesseduffield",
             "repo": "lazygit",
-            "stars": 84138,
+            "stars": 84157,
             "topics": [
               "cli",
               "git",
@@ -224,7 +224,7 @@
             "open_issues": 48,
             "owner": "DetachHead",
             "repo": "rebased",
-            "stars": 6636,
+            "stars": 6638,
             "topics": []
           },
           "first_seen": "2026-08-28T06:50:14.611Z"
@@ -245,7 +245,7 @@
             "open_issues": 368,
             "owner": "Murmele",
             "repo": "Gittyup",
-            "stars": 2338,
+            "stars": 2339,
             "topics": [
               "cpp",
               "git",
@@ -307,7 +307,7 @@
             "open_issues": 96,
             "owner": "Auto-Explore",
             "repo": "GitComet",
-            "stars": 1061,
+            "stars": 1062,
             "topics": [
               "cross-platform",
               "desktop-app",
@@ -390,11 +390,11 @@
             "id": 156317154,
             "language": "Java",
             "license": "MIT",
-            "last_commit": "2026-11-28T03:33:24Z",
+            "last_commit": "2026-11-29T00:45:15Z",
             "open_issues": 0,
             "owner": "theonedev",
             "repo": "onedev",
-            "stars": 15384,
+            "stars": 15385,
             "topics": [
               "ai",
               "ci-cd",
@@ -421,7 +421,7 @@
             "id": 9350746,
             "language": "Scala",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T07:49:34Z",
+            "last_commit": "2026-11-28T08:35:00Z",
             "open_issues": 325,
             "owner": "gitbucket",
             "repo": "gitbucket",
@@ -451,7 +451,7 @@
             "open_issues": 88,
             "owner": "charmbracelet",
             "repo": "soft-serve",
-            "stars": 7268,
+            "stars": 7267,
             "topics": [
               "git",
               "golang",
@@ -504,11 +504,11 @@
             "id": 169250119,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-27T15:04:31Z",
-            "open_issues": 110,
+            "last_commit": "2026-11-28T11:23:16Z",
+            "open_issues": 106,
             "owner": "evilmartians",
             "repo": "lefthook",
-            "stars": 9063,
+            "stars": 9067,
             "topics": [
               "git",
               "go",
@@ -618,7 +618,7 @@
             "open_issues": 16,
             "owner": "github",
             "repo": "gitignore",
-            "stars": 176478,
+            "stars": 176481,
             "topics": [
               "git",
               "gitignore"
@@ -639,7 +639,7 @@
             "language": "Shell",
             "license": "MIT",
             "last_commit": "2026-11-26T08:04:52Z",
-            "open_issues": 92,
+            "open_issues": 93,
             "owner": "tj",
             "repo": "git-extras",
             "stars": 18135,
@@ -665,7 +665,7 @@
             "open_issues": 238,
             "owner": "jonas",
             "repo": "tig",
-            "stars": 13389,
+            "stars": 13390,
             "topics": [
               "c",
               "git",
@@ -691,7 +691,7 @@
             "open_issues": 7,
             "owner": "release-it",
             "repo": "release-it",
-            "stars": 9086,
+            "stars": 9085,
             "topics": [
               "automation",
               "bump",
@@ -732,7 +732,7 @@
             "open_issues": 28,
             "owner": "conventional-changelog",
             "repo": "conventional-changelog",
-            "stars": 8533,
+            "stars": 8534,
             "topics": [
               "changelog",
               "git",
@@ -760,7 +760,7 @@
             "open_issues": 36,
             "owner": "magicmonty",
             "repo": "bash-git-prompt",
-            "stars": 6941,
+            "stars": 6942,
             "topics": []
           },
           "first_seen": "2026-08-28T06:50:14.611Z"
@@ -781,7 +781,7 @@
             "open_issues": 74,
             "owner": "michenriksen",
             "repo": "gitrob",
-            "stars": 6194,
+            "stars": 6193,
             "topics": [
               "github-api",
               "golang",
@@ -807,7 +807,7 @@
             "open_issues": 31,
             "owner": "tummychow",
             "repo": "git-absorb",
-            "stars": 5771,
+            "stars": 5770,
             "topics": [
               "git",
               "rebase"
@@ -886,7 +886,7 @@
             "open_issues": 46,
             "owner": "cooperspencer",
             "repo": "gickup",
-            "stars": 1519,
+            "stars": 1522,
             "topics": [
               "backup",
               "git"
@@ -945,7 +945,7 @@
             "open_issues": 6,
             "owner": "unixorn",
             "repo": "git-extra-commands",
-            "stars": 1176,
+            "stars": 1177,
             "topics": [
               "antigen",
               "bash",
@@ -1090,7 +1090,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:38:22.363Z",
+    "last_updated": "2026-11-29T03:36:09.148Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome Git tools, resources and shiny things",
