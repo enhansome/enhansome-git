@@ -25,10 +25,10 @@ Pull requests on interesting tools/projects/resources are welcome.
 
 *There are tons of learning material on the Web*
 
-* [Flight rules for Git](https://github.com/k88hudson/git-flight-rules) ⭐ 42,569 | 🐛 11 | 📅 2026-11-24 - guide about what to do when things go wrong
-* [Git Tips](https://github.com/git-tips/tips) ⭐ 21,724 | 🐛 5 | 🌐 JavaScript | 📅 2026-10-31
-* [Git & Git-Flow Cheat Sheet](https://github.com/arslanbilal/git-cheat-sheet) ⭐ 7,498 | 🐛 0 | 📅 2026-11-05
-* [Git-It](https://github.com/jlord/git-it-electron) ⭐ 4,883 | 🐛 137 | 🌐 Perl | 📅 2024-04-10 - Interactive Tutorial App that runs on your Desktop!
+* [Flight rules for Git](https://github.com/k88hudson/git-flight-rules) ⭐ 42,570 | 🐛 11 | 📅 2026-11-24 - guide about what to do when things go wrong
+* [Git Tips](https://github.com/git-tips/tips) ⭐ 21,723 | 🐛 5 | 🌐 JavaScript | 📅 2026-10-31
+* [Git & Git-Flow Cheat Sheet](https://github.com/arslanbilal/git-cheat-sheet) ⭐ 7,499 | 🐛 0 | 📅 2026-11-05
+* [Git-It](https://github.com/jlord/git-it-electron) ⭐ 4,882 | 🐛 137 | 🌐 Perl | 📅 2024-04-10 - Interactive Tutorial App that runs on your Desktop!
 * [Fork and Pull Request Workflow](https://github.com/susam/gitpr) ⭐ 962 | 🐛 1 | 🌐 Makefile | 📅 2024-02-13 - Very nicely explained, simple and crisp way of understanding git fork and pull request workflow.
 * [The ultimate guide to <code>.gitignore</code>](https://github.com/groda/the_ultimate_gitignore_guide) ⭐ 42 | 🐛 5 | 📅 2026-04-10 All about `.gitignore`.
 * [Try Git](https://try.github.io/) - learn Git in 15 minutes with pseudo-terminal interface
@@ -71,12 +71,12 @@ Pull requests on interesting tools/projects/resources are welcome.
 
 *Git clients are available on every platform, from mainframe to your mobile device*
 
-* [lazygit](https://github.com/jesseduffield/lazygit) ⭐ 84,217 | 🐛 1,084 | 🌐 Go | 📅 2026-12-01 - A simple terminal UI for git commands, written in Go
-* [Ungit](https://github.com/FredrikNoren/ungit) ⭐ 10,616 | 🐛 243 | 🌐 JavaScript | 📅 2026-09-03 - The easiest way to use git. On any platform. Anywhere.
-* [Rebased](https://github.com/DetachHead/rebased) ⭐ 6,654 | 🐛 48 | 🌐 Java | 📅 2026-11-27 - A git client based on the IntelliJ platform
+* [lazygit](https://github.com/jesseduffield/lazygit) ⭐ 84,242 | 🐛 1,058 | 🌐 Go | 📅 2026-12-02 - A simple terminal UI for git commands, written in Go
+* [Ungit](https://github.com/FredrikNoren/ungit) ⭐ 10,618 | 🐛 243 | 🌐 JavaScript | 📅 2026-09-03 - The easiest way to use git. On any platform. Anywhere.
+* [Rebased](https://github.com/DetachHead/rebased) ⭐ 6,674 | 🐛 48 | 🌐 Java | 📅 2026-11-27 - A git client based on the IntelliJ platform
 * [Gittyup](https://github.com/Murmele/Gittyup) ⭐ 2,342 | 🐛 368 | 🌐 C++ | 📅 2026-11-03 - a graphical Git client designed to help you understand and manage your source code history.
-* [Git Add-ons](https://github.com/stevemao/awesome-git-addons) ⭐ 2,219 | 🐛 19 | 📅 2024-10-15 - Enhance the basic `git` CLI
-* [GitComet](https://github.com/Auto-Explore/GitComet) ⭐ 1,069 | 🐛 98 | 🌐 Rust | 📅 2026-12-01 - Fast git gui, Windows, macOs, Linux, written in Rust
+* [Git Add-ons](https://github.com/stevemao/awesome-git-addons) ⭐ 2,220 | 🐛 19 | 📅 2024-10-15 - Enhance the basic `git` CLI
+* [GitComet](https://github.com/Auto-Explore/GitComet) ⭐ 1,073 | 🐛 97 | 🌐 Rust | 📅 2026-12-02 - Fast git gui, Windows, macOs, Linux, written in Rust
 * [SGit](https://github.com/sheimi/SGit) ⭐ 379 | 🐛 6 | 🌐 Java | 📅 2021-11-18 - Git client for Android 4.x
 * [gitj (Git Journey)](https://github.com/roblillack/gitj) ⭐ 2 | 🐛 0 | 🌐 Rust | 📅 2026-11-01 - Fast, small, cross-platform GUI git client (gitk/git-gui style) with image diff support
 * [GitHub Desktop](https://desktop.github.com/) - Git Client by GitHub. works with GitHub and GitHub Enterprise seamlessly
@@ -101,7 +101,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 
 * [GitHub](https://github.com/) - the de-facto git hosting service. Perfect integration with most external services.
   * [Awesome GitHub](https://github.com/phillipadsmith/awesome-github) ⭐ 978 | 🐛 13 | 📅 2024-03-04 - Resources & Learning for GitHub
-    * [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet) ⭐ 60,720 | 🐛 51 | 📅 2024-04-15
+    * [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet) ⭐ 60,749 | 🐛 51 | 📅 2024-04-15
     * [GitHub Browser Extensions](https://github.com/stefanbuck/awesome-browser-extensions-for-github) ⭐ 3,334 | 🐛 36 | 🌐 JavaScript | 📅 2024-08-18
 * [BitBucket](https://bitbucket.org/) - well-known for its free private repository (5 user max).
 * [Jetbrains Space](https://www.jetbrains.com/space/) - Jetbrains all-in-one solution for software teams, with IM, ticket tracking, source control.
@@ -115,8 +115,8 @@ Pull requests on interesting tools/projects/resources are welcome.
 
 *Or you can host the code yourselves*
 
-* [onedev](https://github.com/theonedev/onedev) ⭐ 15,384 | 🐛 0 | 🌐 Java | 📅 2026-11-29 - Self-hosted Git Server with Kanban and CI/CD
-* [GitBucket](https://github.com/takezoe/gitbucket/) ⭐ 9,432 | 🐛 325 | 🌐 Scala | 📅 2026-12-01 - a GitHub clone powered by Scala.
+* [onedev](https://github.com/theonedev/onedev) ⭐ 15,390 | 🐛 0 | 🌐 Java | 📅 2026-11-29 - Self-hosted Git Server with Kanban and CI/CD
+* [GitBucket](https://github.com/takezoe/gitbucket/) ⭐ 9,432 | 🐛 326 | 🌐 Scala | 📅 2026-12-02 - a GitHub clone powered by Scala.
 * [Soft Serve](https://github.com/charmbracelet/soft-serve) ⚠️ Archived - a tasty, self-hostable Git server for the command line
 * [Gitolite](https://gitolite.com/gitolite/) - a simple with fine-grained access control
 * [GitHub Enterprise](https://enterprise.github.com/) - self-hosted solution provided from GitHub
@@ -158,8 +158,8 @@ Pull requests on interesting tools/projects/resources are welcome.
 
 *Git provide hooks at commit/push phrase, allowing integration with and code quality checking tool and Continuous Integration (CI)*
 
-* [husky](https://github.com/typicode/husky) ⭐ 35,406 | 🐛 112 | 🌐 JavaScript | 📅 2026-03-19 - modern native Git hooks made easy.
-* [lefthook](https://github.com/evilmartians/lefthook) ⭐ 9,074 | 🐛 120 | 🌐 Go | 📅 2026-11-30 - fast and powerful Git hooks manager for any type of project.
+* [husky](https://github.com/typicode/husky) ⭐ 35,409 | 🐛 111 | 🌐 JavaScript | 📅 2026-03-19 - modern native Git hooks made easy.
+* [lefthook](https://github.com/evilmartians/lefthook) ⭐ 9,078 | 🐛 122 | 🌐 Go | 📅 2026-11-30 - fast and powerful Git hooks manager for any type of project.
 * [Overcommit](https://github.com/brigade/overcommit) ⭐ 4,002 | 🐛 0 | 🌐 Ruby | 📅 2026-11-11 - a extendable Git hook manager written with Ruby.
 * [Mookme](https://github.com/Escape-Technologies/mookme) ⚠️ Archived - A simple and easy-to-use, yet powerful and language agnostic git hook for monorepos.
 * [quickhook](https://github.com/dirk/quickhook) ⭐ 61 | 🐛 0 | 🌐 Go | 📅 2026-08-26 - a fast, Unix'y, opinionated Git hook runner.
@@ -170,21 +170,21 @@ Pull requests on interesting tools/projects/resources are welcome.
 
 *Various tools for daily operations*
 
-* [GitIgnore Collection](https://github.com/github/gitignore) ⭐ 176,500 | 🐛 18 | 📅 2026-11-24 - collection of gitignore files for various programming language
-* [git-extras](https://github.com/tj/git-extras) ⭐ 18,134 | 🐛 97 | 🌐 Shell | 📅 2026-11-26 – git utilities adding useful git commands.
+* [GitIgnore Collection](https://github.com/github/gitignore) ⭐ 176,501 | 🐛 19 | 📅 2026-11-24 - collection of gitignore files for various programming language
+* [git-extras](https://github.com/tj/git-extras) ⭐ 18,134 | 🐛 96 | 🌐 Shell | 📅 2026-12-01 – git utilities adding useful git commands.
 * [tig](https://github.com/jonas/tig) ⭐ 13,393 | 🐛 238 | 🌐 C | 📅 2026-11-11 - text-mode interface for git.
-* [release-it](https://github.com/webpro/release-it) ⭐ 9,083 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-25 - Automate releases for Git repositories and/or npm packages. Changelog generation, GitHub/GitLab releases, etc.
-* [conventional-changelog](https://github.com/conventional-changelog/conventional-changelog) ⭐ 8,535 | 🐛 28 | 🌐 TypeScript | 📅 2026-12-01 - a set of tools for parsing [conventional commit](https://conventionalcommits.org/) messages from git histories
+* [release-it](https://github.com/webpro/release-it) ⭐ 9,086 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-25 - Automate releases for Git repositories and/or npm packages. Changelog generation, GitHub/GitLab releases, etc.
+* [conventional-changelog](https://github.com/conventional-changelog/conventional-changelog) ⭐ 8,536 | 🐛 29 | 🌐 TypeScript | 📅 2026-12-02 - a set of tools for parsing [conventional commit](https://conventionalcommits.org/) messages from git histories
 * [bash-git-prompt](https://github.com/magicmonty/bash-git-prompt) ⭐ 6,942 | 🐛 36 | 🌐 Shell | 📅 2026-11-16 - An informative and fancy bash prompt for Git users
 * [Gitrob](https://github.com/michenriksen/gitrob) ⚠️ Archived - a command line tool to find sensitive information lingering in publicly available files on GitHub
-* [git-absorb](https://github.com/tummychow/git-absorb) ⭐ 5,773 | 🐛 31 | 🌐 Rust | 📅 2026-02-14 - `git commit --fixup`, but automatic
-* [ghq](https://github.com/motemen/ghq) ⭐ 3,834 | 🐛 46 | 🌐 Go | 📅 2026-11-23 — Organization for remote repositories
-* [awesome-git-addons](https://github.com/stevemao/awesome-git-addons) ⭐ 2,219 | 🐛 19 | 📅 2024-10-15 - lists more than 20 git addons including all available commands
-* [gickup](https://github.com/cooperspencer/gickup) ⭐ 1,523 | 🐛 46 | 🌐 Go | 📅 2026-11-03 - Backup repos from various hosters to local or other hosters.
-* [multi-gitter](https://github.com/lindell/multi-gitter) ⭐ 1,250 | 🐛 62 | 🌐 Go | 📅 2026-12-01 - a tool to make changes in multiple repositories simultaneously
-* [git-extra-commands](https://github.com/unixorn/git-extra-commands) ⭐ 1,177 | 🐛 11 | 🌐 Shell | 📅 2026-11-30 - Another collection of useful git commands.
+* [git-absorb](https://github.com/tummychow/git-absorb) ⭐ 5,773 | 🐛 32 | 🌐 Rust | 📅 2026-02-14 - `git commit --fixup`, but automatic
+* [ghq](https://github.com/motemen/ghq) ⭐ 3,835 | 🐛 46 | 🌐 Go | 📅 2026-11-23 — Organization for remote repositories
+* [awesome-git-addons](https://github.com/stevemao/awesome-git-addons) ⭐ 2,220 | 🐛 19 | 📅 2024-10-15 - lists more than 20 git addons including all available commands
+* [gickup](https://github.com/cooperspencer/gickup) ⭐ 1,527 | 🐛 47 | 🌐 Go | 📅 2026-11-03 - Backup repos from various hosters to local or other hosters.
+* [multi-gitter](https://github.com/lindell/multi-gitter) ⭐ 1,251 | 🐛 63 | 🌐 Go | 📅 2026-12-02 - a tool to make changes in multiple repositories simultaneously
+* [git-extra-commands](https://github.com/unixorn/git-extra-commands) ⭐ 1,177 | 🐛 10 | 🌐 Shell | 📅 2026-12-02 - Another collection of useful git commands.
 * [gitbackup](https://github.com/amitsaha/gitbackup) ⭐ 243 | 🐛 14 | 🌐 Go | 📅 2026-11-30 - a tool to backup your Bitbucket, GitHub and GitLab repositories.
-* [soba](https://github.com/jonhadfield/soba) ⭐ 176 | 🐛 4 | 🌐 Go | 📅 2026-11-27 - scheduled backups of repositories from popular providers with change detection.
+* [soba](https://github.com/jonhadfield/soba) ⭐ 177 | 🐛 4 | 🌐 Go | 📅 2026-11-27 - scheduled backups of repositories from popular providers with change detection.
 * [gitwalk](https://github.com/pazdera/gitwalk) ⭐ 120 | 🐛 7 | 🌐 CoffeeScript | 📅 2018-10-17 - Bulk processing of git repos
 * [git-follow](https://github.com/nickolasburr/git-follow) ⭐ 34 | 🐛 1 | 🌐 Perl | 📅 2026-04-29 - a tool for following lifetime changes of a file throughout the history of a Git repository.
 * [myrepos](https://myrepos.branchable.com/) - a tool to manage multiple version control repositories
@@ -201,9 +201,9 @@ Pull requests on interesting tools/projects/resources are welcome.
 *Git is designed for source control management. but people extend the idea and push version control to everywhere*
 
 * [Git Large File Storage](https://git-lfs.github.com/) - practical solution for versioning large files. supported by GitHub
-* [Git Virtual File System or GVFS](https://github.com/Microsoft/GVFS) ⭐ 6,150 | 🐛 325 | 🌐 C# | 📅 2026-11-30 - solution for managing very large Git repository while maintaining speed and efficiency of most operations. in developement by Microsoft.
+* [Git Virtual File System or GVFS](https://github.com/Microsoft/GVFS) ⭐ 6,149 | 🐛 325 | 🌐 C# | 📅 2026-12-02 - solution for managing very large Git repository while maintaining speed and efficiency of most operations. in developement by Microsoft.
 * [git-annex](https://git-annex.branchable.com/) - allow managing large binaries among machines, as if operation a normal git repository. possible to creates a synchronised folder with [git-annex assistant](https://git-annex.branchable.com/assistant/).
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

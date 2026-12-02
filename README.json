@@ -19,7 +19,7 @@
             "open_issues": 11,
             "owner": "k88hudson",
             "repo": "git-flight-rules",
-            "stars": 42569,
+            "stars": 42570,
             "topics": []
           },
           "first_seen": "2026-08-28T06:50:14.611Z"
@@ -40,7 +40,7 @@
             "open_issues": 5,
             "owner": "git-tips",
             "repo": "tips",
-            "stars": 21724,
+            "stars": 21723,
             "topics": [
               "git",
               "tips",
@@ -65,7 +65,7 @@
             "open_issues": 0,
             "owner": "arslanbilal",
             "repo": "git-cheat-sheet",
-            "stars": 7498,
+            "stars": 7499,
             "topics": [
               "cheatsheet",
               "git",
@@ -91,7 +91,7 @@
             "open_issues": 137,
             "owner": "jlord",
             "repo": "git-it-electron",
-            "stars": 4883,
+            "stars": 4882,
             "topics": []
           },
           "first_seen": "2026-08-28T06:50:14.611Z"
@@ -168,11 +168,11 @@
             "id": 134017286,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-01T10:10:08Z",
-            "open_issues": 1084,
+            "last_commit": "2026-12-02T17:41:32Z",
+            "open_issues": 1058,
             "owner": "jesseduffield",
             "repo": "lazygit",
-            "stars": 84217,
+            "stars": 84242,
             "topics": [
               "cli",
               "git",
@@ -197,7 +197,7 @@
             "open_issues": 243,
             "owner": "FredrikNoren",
             "repo": "ungit",
-            "stars": 10616,
+            "stars": 10618,
             "topics": [
               "git",
               "javascript",
@@ -224,7 +224,7 @@
             "open_issues": 48,
             "owner": "DetachHead",
             "repo": "rebased",
-            "stars": 6654,
+            "stars": 6674,
             "topics": []
           },
           "first_seen": "2026-08-28T06:50:14.611Z"
@@ -273,7 +273,7 @@
             "open_issues": 19,
             "owner": "stevemao",
             "repo": "awesome-git-addons",
-            "stars": 2219,
+            "stars": 2220,
             "topics": [
               "add-on",
               "add-ons",
@@ -303,11 +303,11 @@
             "id": 1138555358,
             "language": "Rust",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T11:05:44Z",
-            "open_issues": 98,
+            "last_commit": "2026-12-02T14:53:54Z",
+            "open_issues": 97,
             "owner": "Auto-Explore",
             "repo": "GitComet",
-            "stars": 1069,
+            "stars": 1073,
             "topics": [
               "cross-platform",
               "desktop-app",
@@ -394,7 +394,7 @@
             "open_issues": 0,
             "owner": "theonedev",
             "repo": "onedev",
-            "stars": 15384,
+            "stars": 15390,
             "topics": [
               "ai",
               "ci-cd",
@@ -421,8 +421,8 @@
             "id": 9350746,
             "language": "Scala",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T07:29:15Z",
-            "open_issues": 325,
+            "last_commit": "2026-12-02T14:17:06Z",
+            "open_issues": 326,
             "owner": "gitbucket",
             "repo": "gitbucket",
             "stars": 9432,
@@ -479,10 +479,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-03-19T23:03:16Z",
-            "open_issues": 112,
+            "open_issues": 111,
             "owner": "typicode",
             "repo": "husky",
-            "stars": 35406,
+            "stars": 35409,
             "topics": [
               "commit",
               "git",
@@ -505,10 +505,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-30T07:07:23Z",
-            "open_issues": 120,
+            "open_issues": 122,
             "owner": "evilmartians",
             "repo": "lefthook",
-            "stars": 9074,
+            "stars": 9078,
             "topics": [
               "git",
               "go",
@@ -615,10 +615,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-24T22:37:32Z",
-            "open_issues": 18,
+            "open_issues": 19,
             "owner": "github",
             "repo": "gitignore",
-            "stars": 176500,
+            "stars": 176501,
             "topics": [
               "git",
               "gitignore"
@@ -638,8 +638,8 @@
             "id": 817345,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-26T08:04:52Z",
-            "open_issues": 97,
+            "last_commit": "2026-12-01T12:26:07Z",
+            "open_issues": 96,
             "owner": "tj",
             "repo": "git-extras",
             "stars": 18134,
@@ -691,7 +691,7 @@
             "open_issues": 7,
             "owner": "release-it",
             "repo": "release-it",
-            "stars": 9083,
+            "stars": 9086,
             "topics": [
               "automation",
               "bump",
@@ -728,11 +728,11 @@
             "id": 15639771,
             "language": "TypeScript",
             "license": "ISC",
-            "last_commit": "2026-12-01T02:38:29Z",
-            "open_issues": 28,
+            "last_commit": "2026-12-02T17:34:13Z",
+            "open_issues": 29,
             "owner": "conventional-changelog",
             "repo": "conventional-changelog",
-            "stars": 8535,
+            "stars": 8536,
             "topics": [
               "changelog",
               "git",
@@ -804,7 +804,7 @@
             "language": "Rust",
             "license": "BSD-3-Clause",
             "last_commit": "2026-02-14T03:44:46Z",
-            "open_issues": 31,
+            "open_issues": 32,
             "owner": "tummychow",
             "repo": "git-absorb",
             "stars": 5773,
@@ -831,7 +831,7 @@
             "open_issues": 46,
             "owner": "x-motemen",
             "repo": "ghq",
-            "stars": 3834,
+            "stars": 3835,
             "topics": []
           },
           "first_seen": "2026-08-28T06:50:14.611Z"
@@ -852,7 +852,7 @@
             "open_issues": 19,
             "owner": "stevemao",
             "repo": "awesome-git-addons",
-            "stars": 2219,
+            "stars": 2220,
             "topics": [
               "add-on",
               "add-ons",
@@ -883,10 +883,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-03T09:41:16Z",
-            "open_issues": 46,
+            "open_issues": 47,
             "owner": "cooperspencer",
             "repo": "gickup",
-            "stars": 1523,
+            "stars": 1527,
             "topics": [
               "backup",
               "git"
@@ -906,11 +906,11 @@
             "id": 264844037,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T08:39:58Z",
-            "open_issues": 62,
+            "last_commit": "2026-12-02T12:44:45Z",
+            "open_issues": 63,
             "owner": "lindell",
             "repo": "multi-gitter",
-            "stars": 1250,
+            "stars": 1251,
             "topics": [
               "automation",
               "cli",
@@ -941,8 +941,8 @@
             "id": 24296070,
             "language": "Shell",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T09:52:21Z",
-            "open_issues": 11,
+            "last_commit": "2026-12-02T16:21:12Z",
+            "open_issues": 10,
             "owner": "unixorn",
             "repo": "git-extra-commands",
             "stars": 1177,
@@ -1012,7 +1012,7 @@
             "open_issues": 4,
             "owner": "jonhadfield",
             "repo": "soba",
-            "stars": 176,
+            "stars": 177,
             "topics": [
               "automation",
               "azure-devops",
@@ -1090,7 +1090,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:38:29.653Z",
+    "last_updated": "2026-12-02T18:04:32.327Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome Git tools, resources and shiny things",
@@ -1102,7 +1102,7 @@
       "open_issues": 142,
       "owner": "dictcp",
       "repo": "awesome-git",
-      "stars": 2985,
+      "stars": 2986,
       "topics": [
         "awesome",
         "awesome-list",
